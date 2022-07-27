@@ -1,5 +1,3 @@
-## Blah Blah Blah
-
 - [x] План:
     - [something1.](Test-1)
     - [something2.](Test-2)
